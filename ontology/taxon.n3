@@ -1,0 +1,14 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage> a eco:NaturalEmbodiment ;
+    dct:title "Cotter Riparian Woodland Foliage Assemblage" ;
+    ocs:epistemicClass "Empirical" ;
+    eco:adultHeightM "5.95"^^xsd:decimal ;
+    eco:canopyWidthM "5.7"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#socket_observe> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#socket_ecological_couple> .
