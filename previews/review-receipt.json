@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 518272,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cotter-woodland-foliage-assemblage\\dist\\cotter-woodland-foliage-assemblage.10d",
+    "path": "\\/?/<workspace>/eco-intent/cotter-woodland-foliage-assemblage/dist/cotter-woodland-foliage-assemblage.10d",
     "sha256": "1e81ca99d515fb3711dcbca95e8493bb2dcc8fdcef4806de41647f60fbe3267d"
   },
   "textures": {

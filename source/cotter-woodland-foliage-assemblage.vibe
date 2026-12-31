@@ -141,35 +141,35 @@ let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
 let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     mesh: frame_mesh, source_10d: unwrapped.container_10d, tangents: mikkt.tangents, bsdf_graph: bsdf.bsdf_json,
     colour_map: surface_pbr_set.colour, normal_map: surface_pbr_set.normal, orm_map: surface_pbr_set.orm,
-    albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage", topology: true, spatial_index: true
+    albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage", topology: true, spatial_index: true
 });
 let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
     source: pbr_base,
     joints: [
-        {iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#root_collar",swing_twist_rad:[0.06000,0.06000,-0.05000,0.05000],solver_regime:0,bone_length_m:1.40000,segment_mass_kg:280.00000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#lower_bole",parent:0,swing_twist_rad:[0.12000,0.12000,-0.10000,0.10000],solver_regime:1,bone_length_m:1.50000,segment_mass_kg:160.00000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#upper_crown",parent:1,swing_twist_rad:[0.24000,0.24000,-0.18000,0.18000],solver_regime:1,bone_length_m:1.60000,segment_mass_kg:95.00000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#bough_north",parent:2,swing_twist_rad:[0.35000,0.35000,-0.25000,0.25000],solver_regime:1,bone_length_m:1.80000,segment_mass_kg:35.00000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#bough_south",parent:2,swing_twist_rad:[0.35000,0.35000,-0.25000,0.25000],solver_regime:1,bone_length_m:1.80000,segment_mass_kg:35.00000,epistemic_tier:1,confidence_q8:242}
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#root_collar",swing_twist_rad:[0.06000,0.06000,-0.05000,0.05000],solver_regime:0,bone_length_m:1.40000,segment_mass_kg:280.00000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#lower_bole",parent:0,swing_twist_rad:[0.12000,0.12000,-0.10000,0.10000],solver_regime:1,bone_length_m:1.50000,segment_mass_kg:160.00000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#upper_crown",parent:1,swing_twist_rad:[0.24000,0.24000,-0.18000,0.18000],solver_regime:1,bone_length_m:1.60000,segment_mass_kg:95.00000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#bough_north",parent:2,swing_twist_rad:[0.35000,0.35000,-0.25000,0.25000],solver_regime:1,bone_length_m:1.80000,segment_mass_kg:35.00000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#bough_south",parent:2,swing_twist_rad:[0.35000,0.35000,-0.25000,0.25000],solver_regime:1,bone_length_m:1.80000,segment_mass_kg:35.00000,epistemic_tier:1,confidence_q8:242}
     ]
 });
 let rig_binds = [
-        {iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#root_collar",world_position_m:[0.0,0.000,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#lower_bole",world_position_m:[0.0,1.264,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#upper_crown",world_position_m:[0.0,2.529,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#bough_north",world_position_m:[0.0,3.793,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#bough_south",world_position_m:[0.0,5.058,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]}
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#root_collar",world_position_m:[0.0,0.000,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#lower_bole",world_position_m:[0.0,1.264,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#upper_crown",world_position_m:[0.0,2.529,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#bough_north",world_position_m:[0.0,3.793,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#bough_south",world_position_m:[0.0,5.058,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]}
 ];
 let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 4.76, actor_group_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#root_collar", context_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage"
+    falloff_m: 4.76, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#root_collar", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage"
 });
 let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 4.76, actor_group_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#root_collar", context_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage",
+    falloff_m: 4.76, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#root_collar", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage",
     morph_targets: [
-        { iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#morph_primary_flex", deltas: [{ vertex: 0, position_m: [0.0, 0.008, 0.0] }, { vertex: 1, position_m: [0.0, 0.005, 0.003] }] },
-        { iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#morph_secondary_settle", deltas: [{ vertex: 2, position_m: [0.0, -0.006, 0.0] }, { vertex: 3, position_m: [0.003, -0.004, 0.0] }] }
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#morph_primary_flex", deltas: [{ vertex: 0, position_m: [0.0, 0.008, 0.0] }, { vertex: 1, position_m: [0.0, 0.005, 0.003] }] },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#morph_secondary_settle", deltas: [{ vertex: 2, position_m: [0.0, -0.006, 0.0] }, { vertex: 3, position_m: [0.003, -0.004, 0.0] }] }
     ]
 });
 let pheno_a = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
@@ -182,7 +182,7 @@ let pheno_b = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
 });
 let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
     source: skl2.container_10d,
-    taxon_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage",
+    taxon_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage",
     envelope: {
         length_m: [2.565, 11.970],
         width_m: [2.565, 11.970],
@@ -197,8 +197,8 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
     ],
     mode_count: 2,
     affordances: [
-        {action_iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#act_canopy_shade_couple",anchor_joint_iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#root_collar",capability_iri:"https://ecopunk.org/ontology/biosphere#EcologicalAffordance",topic_iri:"https://ecopunk.org/topic/microclimate_evapotranspiration",category:"physical"},
-        {action_iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#act_avian_perch",anchor_joint_iri:"https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#root_collar",capability_iri:"https://ecopunk.org/ontology/biosphere#EcologicalAffordance",topic_iri:"https://ecopunk.org/topic/riparian_habitat",category:"physical"}
+        {action_iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#act_canopy_shade_couple",anchor_joint_iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#root_collar",capability_iri:"https://ns.civics.au/ecopunk/ontology/biosphere#EcologicalAffordance",topic_iri:"https://ns.civics.au/ecopunk/topic/microclimate_evapotranspiration",category:"physical"},
+        {action_iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#act_avian_perch",anchor_joint_iri:"https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#root_collar",capability_iri:"https://ns.civics.au/ecopunk/ontology/biosphere#EcologicalAffordance",topic_iri:"https://ns.civics.au/ecopunk/topic/riparian_habitat",category:"physical"}
     ],
     developmental_keyframes: [
         { age_days: 0.0, stage: 1, crown_scale: 0.98, trunk_scale: 0.98, lai_multiplier: 0.96 },
@@ -207,10 +207,10 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
 });
 let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
     source: base_skin.mesh,
-    geometry_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#gtop",
+    geometry_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#gtop",
     metric_regime: "Euclidean",
     graphs: [{
-        graph_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#ecological_interaction_sockets",
+        graph_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#ecological_interaction_sockets",
         role: "SemanticOverlay",
         morphology: "DirectedMultigraph",
         anchors: [
@@ -252,10 +252,10 @@ let motor_fti = capability.invoke("hypermedia.kinetics.interpolate_motor_fti", {
 });
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 960, max_error: 0.04 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 320, max_error: 0.09 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#lod1", topology: true, spatial_index: true });
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#lod2", topology: true, spatial_index: true });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#lod2", topology: true, spatial_index: true });
 let impostor_src = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
-    mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage#impostor-src", topology: true, spatial_index: false
+    mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage#impostor-src", topology: true, spatial_index: false
 });
 let impostor = capability.invoke("hypermedia.manifold.build_cluster_dag_and_impostor", {
     source_10d: impostor_src, bake_octahedral_impostor: true, impostor_grid: 4, impostor_view_resolution: 16

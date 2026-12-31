@@ -3,7 +3,7 @@
   "name": "cotter-woodland-foliage-assemblage",
   "domain": "biosphere",
   "work_packet": "COTTER-WOODLAND-V2",
-  "entity_iri": "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage",
   "entry_source": "source/cotter-woodland-foliage-assemblage.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

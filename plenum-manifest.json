@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/cotter-woodland-foliage-assemblage",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/cotter-woodland-foliage-assemblage",
   "slug": "cotter-woodland-foliage-assemblage",
   "title": "Cotter Riparian Woodland Foliage Assemblage",
   "source_repo": "eco-intent",
