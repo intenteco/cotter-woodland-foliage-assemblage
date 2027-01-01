@@ -3,23 +3,23 @@
     "active_harmonic_order": 12,
     "bounds_max": [
       2.965428113937378,
-      5.831689834594727,
-      2.9720399379730225
+      5.831783294677734,
+      2.9703330993652344
     ],
     "bounds_min": [
-      -2.738403081893921,
+      -2.74015736579895,
       0.0,
       -2.6649880409240723
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 13.991730690002441,
+    "camera_distance": 13.991863250732422,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      0.11351251602172852,
-      2.9158449172973633,
-      0.1535259485244751
+      0.11263537406921387,
+      2.915891647338867,
+      0.15267252922058105
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 64,
     "lighting": {
@@ -44,76 +44,79 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 13.991730690002441,
+    "requested_camera_distance": 13.991863250732422,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 32252,
-    "vertex_count": 16368,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 15884,
+    "vertex_count": 8184,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 518272,
-    "path": "\\/?/<workspace>/eco-intent/cotter-woodland-foliage-assemblage/dist/cotter-woodland-foliage-assemblage.10d",
-    "sha256": "1e81ca99d515fb3711dcbca95e8493bb2dcc8fdcef4806de41647f60fbe3267d"
+    "bytes": 2336768,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\cotter-woodland-foliage-assemblage\\cubic_exhibit\\export\\cotter-woodland-foliage-assemblage-pbr.10d",
+    "sha256": "8de923d84f4088b89e4020fd08ffe0c802b62259f392afcf6b0998a14958cb67"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 258735,
-      "camera_distance_applied": 13.991730690002441,
-      "camera_distance_requested": 13.991730690002441,
+      "bytes": 4868925,
+      "camera_distance_applied": 13.991863250732422,
+      "camera_distance_requested": 13.991863250732422,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        0.11351251602172852,
-        2.9158449172973633,
-        0.1535259485244751
+        0.11263537406921387,
+        2.915891647338867,
+        0.15267252922058105
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "a2364c9210e1c002b6eb1bc68e05a9a68ff2ffc77dde4a25c0b3e6eb912291ba",
+      "sha256": "8751b072eb23cc62d8aafcf587595ee7213c73ff39e9873a146bba562fad5fe9",
       "width": 2048
     },
     {
-      "bytes": 234507,
-      "camera_distance_applied": 13.991730690002441,
-      "camera_distance_requested": 13.991730690002441,
+      "bytes": 4837548,
+      "camera_distance_applied": 13.991863250732422,
+      "camera_distance_requested": 13.991863250732422,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.11351251602172852,
-        2.9158449172973633,
-        0.1535259485244751
+        0.11263537406921387,
+        2.915891647338867,
+        0.15267252922058105
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "2a5dab2fcfa457adbbfb4b082564982b8bc4c4f86c96fb823b25397f73a93959",
+      "sha256": "3904104ac29e241618eedd65148ca2f41a6eb946bcf24c948ffbe7529c5ad4e9",
       "width": 2048
     },
     {
-      "bytes": 250091,
-      "camera_distance_applied": 13.991730690002441,
-      "camera_distance_requested": 13.991730690002441,
+      "bytes": 4842912,
+      "camera_distance_applied": 13.991863250732422,
+      "camera_distance_requested": 13.991863250732422,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.11351251602172852,
-        2.9158449172973633,
-        0.1535259485244751
+        0.11263537406921387,
+        2.915891647338867,
+        0.15267252922058105
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "24fd68390447c7620b912e6515a20fc27b3d0979f843e3f379e06e8859290b35",
+      "sha256": "d5d1809abe2ad72a6cfb23f3cf2f8ec34484c96cb214c2ca8e769331591a4ed3",
       "width": 2048
     }
   ]
