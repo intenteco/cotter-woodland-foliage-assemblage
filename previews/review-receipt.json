@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 2350336,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cotter-woodland-foliage-assemblage\\dist\\cotter-woodland-foliage-assemblage-pbr.10d",
+    "path": "cotter-woodland-foliage-assemblage/dist/cotter-woodland-foliage-assemblage-pbr.10d",
     "sha256": "29583d1f0ee2f6a2febcf98587482c44ba345f5d2295262af19b71709208c27f"
   },
   "textures": {
     "asset_key": "outputs/cotter-woodland-foliage-assemblage-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\cotter-woodland-foliage-assemblage\\dist\\cotter-woodland-foliage-assemblage.hmc",
+    "hmc_path": "cotter-woodland-foliage-assemblage/dist/cotter-woodland-foliage-assemblage.hmc",
     "hmc_sha256": "77edb719a296001d5ad0d9d80fbdddd8e2dc69b768b10aadf9fc7f7311fa78ba",
     "requested": 0,
     "resident": 0
